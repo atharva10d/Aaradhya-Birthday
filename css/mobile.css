@@ -1,0 +1,106 @@
+.ict-invit-page-content {
+  width: 90vw;
+  padding: 1rem;
+}
+
+.ict-invit-main-title {
+  font-size: clamp(1.8rem, 7vw, 2.5rem);
+}
+
+.ict-invit-event-title {
+  font-size: clamp(3rem, 14vw, 4.8rem);
+  line-height: 1.1;
+}
+
+.ict-invit-prompt-title {
+  font-size: clamp(1.4rem, 6vw, 1.8rem);
+  margin-bottom: 1.5rem;
+}
+
+.ict-invit-prompt-buttons {
+  flex-direction: column;
+  gap: 0.75rem;
+  width: 100%;
+  align-items: center;
+}
+.ict-invit-prompt-buttons .ict-invit-button {
+  width: 90%;
+  max-width: 300px;
+}
+
+.ict-invit-game-title {
+  font-size: clamp(1.6rem, 7vw, 2.2rem);
+  margin-bottom: 0.5rem;
+}
+
+.ict-invit-memory-grid {
+  gap: clamp(0.4rem, 2vw, 0.8rem);
+  padding: clamp(0.4rem, 2vw, 0.8rem);
+  max-width: 100%;
+}
+
+.ict-invit-memory-card {
+  aspect-ratio: 1/1;
+  height: auto;
+}
+
+.ict-invit-cake-text-container {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin-bottom: 1rem;
+}
+
+.ict-invit-cake-title {
+  font-size: clamp(1.4rem, 5vw, 1.8rem);
+}
+
+.ict-invit-cake-subtitle {
+  font-size: clamp(1.1rem, 4.5vw, 1.5rem);
+}
+
+.ict-invit-details-content {
+  width: 100%;
+}
+
+.ict-invit-details-text-wrapper {
+  gap: clamp(1rem, 4vw, 1.75rem);
+  width: 100%;
+}
+
+.ict-invit-details-intro {
+  font-size: clamp(0.9rem, 3vw, 1.1rem);
+}
+
+.ict-invit-details-title {
+  font-size: clamp(2.5rem, 12vw, 4rem);
+  line-height: 1.1;
+}
+
+.ict-invit-details-name {
+  font-size: clamp(1rem, 4vw, 1.2rem);
+}
+
+.ict-invit-details-datetime {
+  font-size: clamp(1.3rem, 6vw, 2rem);
+  gap: clamp(0.8rem, 3vw, 1rem);
+}
+
+.ict-invit-details-address {
+  font-size: clamp(1rem, 4vw, 1.2rem);
+  padding: 0 1rem;
+}
+
+.ict-invit-details-buttons {
+  flex-direction: column;
+  gap: 0.8rem;
+  width: 90%;
+  align-items: center;
+}
+
+.ict-invit-details-button {
+  width: 100%;
+  max-width: 320px;
+  font-size: 1.1rem;
+  padding: 1rem;
+}/*# sourceMappingURL=mobile.css.map */
